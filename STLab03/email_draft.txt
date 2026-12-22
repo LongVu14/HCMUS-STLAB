@@ -1,0 +1,14 @@
+Tiêu đề: 21110418_NguyenViTri_STLab03
+Gửi: tuantran261083course@gmail.com
+
+Chào thầy,
+Em gửi bài STLab03 – Unit Testing & Assertions (EduParking).
+- GitHub: https://github.com/nken3821/Software-Testing-HCMUS (thư mục STLab03)
+- Số test: 79 ca thực thi (45 hàm test: 13 positive, 16 negative, 16 edge); line 100%, branch 100%
+- v1: 73 PASS / 6 FAIL / 0 BLOCKED (4 defect: DEF-01..04); v2: 79 PASS / 0 FAIL
+- Mutant: 10/11 bị kill (1 mutant tương đương)
+- Hoàn thành: Phần 1–4 đầy đủ; làm thêm: test chạy thật cho Part 3, impact analysis
+- Còn thiếu: không
+- Lý do nộp trễ (hạn 08/12/2026): [điền]
+Đính kèm: 21110418_NguyenViTri_STLab03.pdf, 21110418_NguyenViTri_STLab03.ipynb
+Nguyễn Vĩ Trí – 21110418 – 23TTH

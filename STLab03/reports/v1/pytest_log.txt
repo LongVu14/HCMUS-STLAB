@@ -1,0 +1,43 @@
+..................F.F.................................F...........F..... [ 91%]
+....FF.                                                                  [100%]
+=================================== FAILURES ===================================
+E   assert 2 == 1
+     +  where 2 = <function parked_hours at 0x7f6ca689e2a0>(datetime.datetime(2026, 1, 5, 8, 0), datetime.datetime(2026, 1, 5, 9, 0))
+     +    where <function parked_hours at 0x7f6ca689e2a0> = app.parked_hours
+     +    and   datetime.datetime(2026, 1, 5, 9, 0) = after(minutes=60)
+./test_functions.py:40: assert 2 == 1
+E   assert 3 == 2
+     +  where 3 = <function parked_hours at 0x7f6ca689e2a0>(datetime.datetime(2026, 1, 5, 8, 0), datetime.datetime(2026, 1, 5, 10, 0))
+     +    where <function parked_hours at 0x7f6ca689e2a0> = app.parked_hours
+     +    and   datetime.datetime(2026, 1, 5, 10, 0) = after(minutes=120)
+./test_functions.py:40: assert 3 == 2
+E   AssertionError: assert not True
+     +  where True = can_enter('59A-12345')
+     +    where can_enter = <parking_app.ParkingLot object at 0x7f6ca67f8d60>.can_enter
+     +      where <parking_app.ParkingLot object at 0x7f6ca67f8d60> = <test_parking.TestReq06CanEnter object at 0x7f6ca68b6ea0>.lot
+./test_parking.py:26: AssertionError: assert not True
+E   assert 2 == 1
+     +  where 2 = <parking_app.ParkingLot object at 0x7f6ca67bc470>.occupied
+     +    where <parking_app.ParkingLot object at 0x7f6ca67bc470> = <test_parking.TestReq09AlreadyInside object at 0x7f6ca6897250>.lot
+./test_parking.py:110: assert 2 == 1
+E   assert 20000 == 70000
+     +  where 20000 = <parking_app.ParkingLot object at 0x7f6ca6776a50>.revenue
+     +    where <parking_app.ParkingLot object at 0x7f6ca6776a50> = <test_parking.TestReq12LostTicket object at 0x7f6ca68979d0>.lot
+./test_parking.py:182: assert 20000 == 70000
+E   assert 200000 == 250000
+     +  where 200000 = <parking_app.ParkingLot object at 0x7f6ca6776ed0>.revenue
+     +    where <parking_app.ParkingLot object at 0x7f6ca6776ed0> = <test_parking.TestReq12LostTicket object at 0x7f6ca68b7950>.lot
+./test_parking.py:186: assert 200000 == 250000
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.13.18-final-0 _______________
+
+Coverage JSON written to file reports/v1/coverage.json
+- Generated html report: file://./reports/v1/pytest_report.html -
+=========================== short test summary info ============================
+FAILED test_functions.py::TestReq02ParkedHours::test_edge_hour_boundaries[60-1]
+FAILED test_functions.py::TestReq02ParkedHours::test_edge_hour_boundaries[120-2]
+FAILED test_parking.py::TestReq06CanEnter::test_edge_debt_exactly_limit_is_rejected
+FAILED test_parking.py::TestReq09AlreadyInside::test_negative_already_inside_keeps_occupied
+FAILED test_parking.py::TestReq12LostTicket::test_positive_lost_ticket_adds_surcharge_to_revenue
+FAILED test_parking.py::TestReq12LostTicket::test_edge_lost_ticket_with_capped_fee
+6 failed, 73 passed in 0.34s

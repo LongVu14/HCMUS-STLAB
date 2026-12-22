@@ -1,0 +1,22 @@
+{
+ "3.4": {
+  "bad_order_A_B": "\u001b[31m\u001b[31m\u001b[1m1 failed\u001b[0m, \u001b[32m1 passed\u001b[0m\u001b[31m in 0.04s\u001b[0m\u001b[0m",
+  "bad_order_B_A": "\u001b[32m\u001b[32m\u001b[1m2 passed\u001b[0m\u001b[32m in 0.01s\u001b[0m\u001b[0m",
+  "fixed_order_A_B": "\u001b[32m\u001b[32m\u001b[1m2 passed\u001b[0m\u001b[32m in 0.01s\u001b[0m\u001b[0m",
+  "fixed_order_B_A": "\u001b[32m\u001b[32m\u001b[1m2 passed\u001b[0m\u001b[32m in 0.01s\u001b[0m\u001b[0m"
+ },
+ "3.5": {
+  "impacted_tests": [],
+  "summary": "\u001b[31m\u001b[31m\u001b[1m13 failed\u001b[0m, \u001b[32m66 passed\u001b[0m\u001b[31m in 0.23s\u001b[0m\u001b[0m",
+  "new_edges": {
+   "23h": 235000,
+   "24h": 245000,
+   "25h": 250000
+  }
+ },
+ "3.8": {
+  "parking_fee_line_coverage_%": 100,
+  "weak_suite_vs_M1": "survived",
+  "strong_suite_vs_M1": "killed"
+ }
+}

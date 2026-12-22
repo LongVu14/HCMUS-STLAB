@@ -1,0 +1,68 @@
+[
+ {
+  "id": "M1",
+  "mutant": "Bỏ mức trần: return min(fee, cap) -> return fee",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M2",
+  "mutant": "Nợ đúng 100.000 được vào: < -> <=",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M3",
+  "mutant": "Làm tròn giờ sai (60 phút thành 2 giờ)",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M4",
+  "mutant": "Phụ thu mất vé không vào doanh thu",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M5",
+  "mutant": "Tăng occupied trước khi kiểm tra ALREADY_INSIDE",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M6",
+  "mutant": "Gói đầu xe máy 4 giờ -> 3 giờ",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M7",
+  "mutant": "Cho phép hours = 0: hours < 1 -> hours < 0",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M8",
+  "mutant": "Bãi đầy dùng == thay >=",
+  "status": "survived",
+  "killed_by": ""
+ },
+ {
+  "id": "M9",
+  "mutant": "Tối thiểu 0 giờ thay vì 1 giờ",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M10",
+  "mutant": "occupancy_rate nhân 10 thay vì 100",
+  "status": "killed",
+  "killed_by": ""
+ },
+ {
+  "id": "M11",
+  "mutant": "Trần CAR 200.000 -> 250.000",
+  "status": "killed",
+  "killed_by": ""
+ }
+]
